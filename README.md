@@ -78,7 +78,7 @@ These repositories contain practical exercises, lab work, testing notes, and evi
 </p>
 
 - **GitHub:** [@revathig04](https://github.com/revathig04)
-- **Email:** [revathig.career@gmail.com](mailto:revathig.career@gmail.com)
+- **Email:** [revathig.career@gmail.com](mailto:revathi.gcareer@gmail.com)
 - **Location:** Chennai, India
 
 ---
